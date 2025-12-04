@@ -1,0 +1,19 @@
+<?php
+$string['pluginname'] = 'Moodle WS Enrol Key (secure)';
+$string['enrol_self_not_enabled'] = 'Self enrol plugin is not enabled on this site';
+$string['invalidcourseid'] = 'Invalid course id';
+$string['couldnotcreateinstance'] = 'Could not create self-enrol instance: {$a}';
+$string['enrol_logs_heading'] = 'Enrol API call logs';
+$string['id'] = 'ID';
+$string['userid'] = 'User ID';
+$string['courseid'] = 'Course ID';
+$string['instanceid'] = 'Instance ID';
+$string['enrol_key_hash'] = 'Enrol key (hash)';
+$string['ip'] = 'IP';
+$string['timecreated'] = 'Time';
+$string['status'] = 'Status';
+$string['message'] = 'Message';
+$string['enrol_lti_missing'] = 'Publish as LTI tool plugin is not available on this Moodle site.';
+$string['publish_impl_required'] = 'Automatic LTI publishing requires version-specific implementation. See README.';
+$string['publish_impl_missing'] = 'Publish implementation not available for this Moodle version.';
+$string['publish_failed'] = 'Publish failed: {$a}';

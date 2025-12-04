@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/moodle_ws_enrolkey/db" VERSION="2025120200" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <TABLES>
+        <TABLE NAME="local_mwse_enrol_log" DEVICE="InnoDB" COMMENT="Logs for moodle_ws_enrolkey plugin">
+            <FIELDS>
+                <FIELD NAME="id"   TYPE="int"    LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+                <FIELD NAME="userid" TYPE="int"  LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+                <FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+                <FIELD NAME="instanceid" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+                <FIELD NAME="enrol_key_hash" TYPE="char" LENGTH="64" NOTNULL="true" DEFAULT=""/>
+                <FIELD NAME="ip" TYPE="char" LENGTH="45" NOTNULL="true" DEFAULT=""/>
+                <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" DEFAULT="0"/>
+                <FIELD NAME="status" TYPE="int" LENGTH="3" NOTNULL="true" DEFAULT="0"/>
+                <FIELD NAME="message" TYPE="text" NOTNULL="false"/>
+            </FIELDS>
+            <KEYS>
+                <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+            </KEYS>
+        </TABLE>
+    </TABLES>
+</XMLDB>
